@@ -44,3 +44,7 @@ Arquivos gerados em `outputs/`:
 - `confidence_levels.csv` — intervalos teóricos por nível;
 - `confidence_intervals_simulation.csv` — resultado da simulação;
 - `confidence_intervals_plot.png` — visualização da cobertura.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
